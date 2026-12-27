@@ -49,14 +49,14 @@ dialog {padding:7px;max-width:96vw;max-height:94vh;cursor:default}
 <li>Adding, deleting or replacing a character or word counts as one correction. Extra text can push error rates above 100%.</li>
 <li><b>Literal scoring</b> counts spelling, case, punctuation and transcription marks. Extra spaces and line breaks are ignored.</li>
 <li><b>Relaxed scoring</b> ignores case, most punctuation and common transcription marks. For example, <code>w'th</code> and <code>w^{th}</code> both count as <code>wth</code>.</li>
-<li><b>Abbreviations. Higher is better.</b> We checked 21 sites on photos 4–6. Credit requires the expected letters and an abbreviation mark of any shape.</li>
+<li><b>Abbreviations. Higher is better.</b> I checked 21 abbreviations on photos 4–6. A match requires the expected letters and an abbreviation mark of any shape.</li>
 </ul>
 <h2>Test notes</h2>
 <ul>
 <li>Letter 1 spans photos 1–3. Each system received full pages. Kraken automatically located and ordered the lines for three models.</li>
-<li>GLM-OCR used instructions tailored to seventeenth-century letters. Its transcription of letter 2 stops early.</li>
-<li>Qwen and GLM-OCR used settings to reduce accidental repetition.</li>
-<li><b>* Letter 4 (photo 6)</b> The reference skips about ten handwritten lines. We scored the text before the gap and the closing, excluding the date.</li>
+<li>For models that accept written instructions, I identified the documents as seventeenth-century English letters.</li>
+<li>I used settings to reduce accidental repetition in Qwen and GLM-OCR. GLM-OCR’s transcription of letter 2 stops early.</li>
+<li><b>* Letter 4 (photo 6)</b> The reference skips about ten handwritten lines. I scored the text before the gap and the closing. I excluded the date.</li>
 </ul>
 <h2>All four letters</h2>
 <table class="stats" aria-label="Results for all four letters">
